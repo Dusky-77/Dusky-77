@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/Go-00a9d2?style=for-the-badge&logo=go&logoColor=black" alt="Go" />
 </p>
 
-<img src="https://raw.githubusercontent.com/Dusky-77/Dusky-77/main/top-langs.svg" width="60%" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/Dusky-77/Dusky-77/main/top-langs.svg" width="40%" alt="Top Languages"/>
 
 ### Frameworks & Libraries
 
