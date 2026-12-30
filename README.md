@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/Go-00a9d2?style=for-the-badge&logo=go&logoColor=black" alt="Go" />
 </p>
 
-<img src="https://ghstats.dev/api/langs?username=Dusky-77&theme=rosepine&hide_border=true&bg=000000&title_color=9d9191&icon_color=cdcfcf&hide_title=true&max_langs=12&layout=horizontal_list" width="60%"/>
+<img src="https://raw.githubusercontent.com/Dusky-77/Dusky-77/main/top-langs.svg" width="60%" alt="Top Languages"/>
 
 ### Frameworks & Libraries
 
@@ -107,7 +107,7 @@
 ## Profile Stats:
 
 <div align="center">
-  <img src="https://ghstats.dev/api/card?username=Dusky-77&theme=rosepine&bg=000000&hide_border=true&border_radius=50&hide=streak%2Cgrade%2Cfollowers%2Cstars%2Ccontributions&max_langs=8" width="55%"/>
+  <img src="https://raw.githubusercontent.com/Dusky-77/Dusky-77/main/profile-stats.svg" width="55%" alt="Profile Stats"/>
 </div>
 
 ## <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/chart-line.svg" width="20" height="20"> Activity Graph
