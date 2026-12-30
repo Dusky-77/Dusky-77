@@ -2,7 +2,7 @@ name: Update Top Languages SVG
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # every 12 hours (same cadence as your activity graph)
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,16 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: >-
-            username=Dusky-77
-            &theme=rose_pine
-            &hide_border=true
-            &bg_color=000000
-            &title_color=9d9191
-            &icon_color=cdcfcf
-            &hide_title=true
-            &langs_count=12
-            &layout=compact
+          options: username=Dusky-77&theme=rose_pine&hide_border=true&bg_color=000000&title_color=9d9191&icon_color=cdcfcf&hide_title=true&langs_count=12&layout=compact
           path: top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
