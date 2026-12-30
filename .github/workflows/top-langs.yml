@@ -1,0 +1,40 @@
+name: Update Top Languages SVG
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"   # every 12 hours (same cadence as your activity graph)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-langs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: >-
+            username=Dusky-77
+            &theme=rose_pine
+            &hide_border=true
+            &bg_color=000000
+            &title_color=9d9191
+            &icon_color=cdcfcf
+            &hide_title=true
+            &langs_count=12
+            &layout=compact
+          path: top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and Push
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add top-langs.svg
+          git diff --staged --quiet || git commit -m "Update top languages SVG"
+          git push
